@@ -1,0 +1,15 @@
+/* AnyOAuth brand color tokens — v1.0, December 2026 */
+:root {
+  --anyoauth-primary: #6363f1;
+  --anyoauth-primary-deep: #5757df;
+  --anyoauth-ink: #29363d;
+  --anyoauth-muted: #656b8a;
+  --anyoauth-surface-tint: #f4f4fa;
+  --anyoauth-border: #e8eaed;
+  --anyoauth-accent-soft: #f0efff;
+  --anyoauth-accent-border: #d7d2fa;
+  --anyoauth-accent-text: #5550bc;
+  --anyoauth-dark: #030527;
+  --anyoauth-dark-primary: #b6aaff;
+  --anyoauth-gradient: linear-gradient(100deg, #8a5bdc, #6b62dc 28%, #5a6be0 48%, #3687b7 70%, #6069e8);
+}

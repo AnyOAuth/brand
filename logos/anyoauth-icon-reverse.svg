@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="AnyOAuth icon">
+  <rect width="512" height="512" rx="112" fill="#6363F1"/>
+  <g transform="translate(100.25 133.6) scale(11.125)"><path d="M7 21v-7a7 7 0 0 1 14 0v4M11 24V14a3 3 0 0 1 6 0v9M3 17v-3a11 11 0 0 1 22 0v7" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="14" cy="-1" r="1.5" fill="none" stroke="#FFFFFF" stroke-width="1"/></g>
+</svg>
